@@ -329,12 +329,12 @@ if (!getRows("Pengaturan").length) {
 
   saveRow("Pengaturan", {
     Kunci: "Alamat_Usaha",
-    Nilai: "Alamat usaha Anda"
+    Nilai: "Dasok-pademawu"
   });
 
   saveRow("Pengaturan", {
     Kunci: "Telepon_Usaha",
-    Nilai: "08xxxxxxxxxx"
+    Nilai: "085895940919"
   });
 }
 
