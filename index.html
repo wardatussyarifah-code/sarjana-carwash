@@ -1,1 +1,84 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SARJANA CARWASH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <section id="loginPage" class="login-page">
+    <div class="login-box">
+      <h1>SARJANA <span>CARWASH</span></h1>
+      <p>Sistem Manajemen Cuci Kendaraan</p>
+
+      <form id="loginForm">
+        <label>Username</label>
+        <input id="username" required placeholder="Masukkan username">
+
+        <label>Password</label>
+        <input id="password" type="password" required
+          placeholder="Masukkan password">
+
+        <button id="loginButton" type="submit">LOGIN</button>
+        <p id="loginError" class="error"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- APLIKASI -->
+  <div id="appPage" class="hidden">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <h2>SARJANA <span>CARWASH</span></h2>
+        <small>Vehicle Wash Management</small>
+      </div>
+
+      <nav id="menu">
+        <p class="menu-title">MENU UTAMA</p>
+        <button data-page="dashboard">▦ Dashboard</button>
+        <button data-page="kasir">▣ Kasir & Transaksi</button>
+        <button data-page="pelanggan">♙ Pelanggan</button>
+        <button data-page="kendaraan">▱ Kendaraan</button>
+        <button data-page="layanan">✧ Layanan & Paket</button>
+
+        <p class="menu-title">KEUANGAN</p>
+        <button data-page="pemasukan">↗ Pemasukan</button>
+        <button data-page="pengeluaran">↘ Pengeluaran</button>
+        <button data-page="laporan">▤ Laporan Keuangan</button>
+        <button data-page="shift">◷ Shift & Kas</button>
+
+        <p class="menu-title admin-only">MANAJEMEN</p>
+        <button class="admin-only" data-page="karyawan">♧ Karyawan</button>
+        <button class="admin-only" data-page="absensi">✓ Absensi</button>
+        <button class="admin-only" data-page="pengguna">⚙ Pengguna</button>
+        <button class="admin-only" data-page="log">☰ Log Aktivitas</button>
+        <button class="admin-only" data-page="pengaturan">⚙ Pengaturan</button>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="menuButton" class="mobile-menu">☰</button>
+        <h2 id="pageHeading">Dashboard</h2>
+
+        <div class="user-area">
+          <span id="userInfo"></span>
+          <button id="logoutButton" class="btn-light">Logout</button>
+        </div>
+      </header>
+
+      <section id="content" class="content"></section>
+    </main>
+  </div>
+
+  <div id="modalHost"></div>
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
